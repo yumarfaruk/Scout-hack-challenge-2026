@@ -1947,7 +1947,6 @@ button.campaign-action:disabled { cursor: wait; }
 .task-missing .label { font-weight: 400; }
 
 /* ================= TASK TYPE ICONS ================= */
-
 .task-icon {
     width: 1.15em;
     height: 1.15em;
